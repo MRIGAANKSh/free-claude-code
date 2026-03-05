@@ -1,5 +1,6 @@
 """FastAPI application factory and configuration."""
 
+import utils.session
 import asyncio
 import os
 from contextlib import asynccontextmanager
